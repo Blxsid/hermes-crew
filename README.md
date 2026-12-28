@@ -1,7 +1,7 @@
 # hermes-crew
 A small team of [Hermes Agent](https://hermes-agent.nousresearch.com/docs) profiles that produce one daily briefing.
 
-These are condensed, anonymized templates of a setup in daily use. They contain no memories, credentials, scripts or personal data.
+These are condensed, anonymized templates of a setup in daily use. They contain no memories, credentials or personal data. See [HOW_IT_WORKS.md](HOW_IT_WORKS.md) for the full description and `scripts/collect_packs.py` for the pack collector.
 
 | Profile | Job |
 |---|---|
